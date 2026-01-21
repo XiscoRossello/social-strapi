@@ -4,7 +4,7 @@ Sistema completo de autenticación OAuth con GitHub usando Next.js 16 y Strapi 5
 
 ## 🎥 Video Demostración
 
-[Ver video de demostración](./Grabación%20de%20pantalla%202026-01-21%20a%20las%2017.46.25.mov)
+<video src="./demo.mp4" controls width="100%"></video>
 
 ## Características
 
